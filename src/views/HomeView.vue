@@ -507,6 +507,12 @@ h1 {
 }
 
 @media (max-width: 800px) {
+  .s5 {
+    top: 38%;
+    right: 8%;
+    bottom: auto;
+  }
+
   .stage {
     padding: 18px 8px 200px;
   }
