@@ -9,8 +9,6 @@
       <span class="star s6"></span>
     </div>
 
-    <img class="seal" :src="seal" alt="Mujer Andina Wines">
-
     <article class="card">
       <figure class="photo">
         <img :src="photo" alt="Picnic en la viña, entre parras y mantas">
@@ -38,7 +36,7 @@
         <p v-if="experienceName" class="name">{{ experienceName }}</p>
 
         <p class="detail">
-          Un tour para dos personas, con degustación guiada por la enóloga fundadora de la viña.
+          Un tour para dos personas, en MUJER ANDINA WINES, con degustación guiada por la enóloga fundadora de la viña.
         </p>
 
         <p class="sign">
@@ -64,6 +62,7 @@
         <p class="about">
           Viña boutique familiar del Valle del Maipo, fundada en 2012 en Champa, Paine, especializada en espumantes de método tradicional con uvas orgánicas y en vinos de autor de cuatro terroirs chilenos. Dirigida por su enóloga fundadora, Andrea Jure Duarte. Reconocida como Mejor Viña Emergente en los Premios Enoturismo Chile de Corfo y por guías nacionales e internacionales. Empresa de capital mayoritariamente femenino certificada por Women Owned International.
         </p>
+        <img class="seal" :src="seal" alt="Mujer Andina Wines">
       </div>
 
       <footer class="foot">
@@ -144,7 +143,7 @@ export default {
   display: grid;
   place-items: center;
   position: relative;
-  padding: 28px 20px 196px;
+  padding: 28px 20px 48px;
   overflow: hidden;
   background:
     radial-gradient(circle at 12% 8%, rgba(232, 201, 138, 0.22), transparent 22%),
@@ -161,40 +160,39 @@ export default {
 
 .star {
   position: absolute;
-  width: 7px;
-  height: 7px;
+  width: 8px;
+  height: 8px;
   background: #e7c98a;
   transform: rotate(45deg);
-  box-shadow: 0 0 10px rgba(231, 201, 138, 0.8);
+  filter: drop-shadow(0 0 4px rgba(231, 201, 138, 0.9));
 }
 
 .star::before,
 .star::after {
   content: "";
   position: absolute;
+  left: 50%;
+  top: 50%;
   background: #f8e7c0;
+  transform: translate(-50%, -50%);
 }
 
 .star::before {
   width: 1px;
-  height: 13px;
-  left: 3px;
-  top: -3px;
+  height: 220%;
 }
 
 .star::after {
-  width: 13px;
+  width: 220%;
   height: 1px;
-  top: 3px;
-  left: -3px;
 }
 
 .s1 { top: 46%; left: 5%; }
-.s2 { top: 12%; right: 10%; width: 5px; height: 5px; }
-.s3 { bottom: 14%; left: 12%; width: 5px; height: 5px; }
-.s4 { top: 38%; left: 4%; width: 4px; height: 4px; }
+.s2 { top: 12%; right: 10%; width: 6px; height: 6px; }
+.s3 { bottom: 14%; left: 12%; width: 6px; height: 6px; }
+.s4 { top: 38%; left: 4%; width: 5px; height: 5px; }
 .s5 { bottom: 22%; right: 18%; }
-.s6 { top: 18%; left: 48%; width: 4px; height: 4px; }
+.s6 { top: 18%; left: 48%; width: 5px; height: 5px; }
 
 .card {
   position: relative;
@@ -246,12 +244,11 @@ export default {
 
 .seal {
   position: absolute;
-  left: 50%;
-  bottom: 24px;
-  z-index: 2;
-  width: 132px;
+  left: 0;
+  top: calc(100% + 4px);
+  width: 108px;
   height: auto;
-  transform: translateX(-50%);
+  margin: 0;
   mix-blend-mode: screen;
 }
 
@@ -363,12 +360,13 @@ h1 {
   flex-direction: column;
   align-items: center;
   gap: 14px;
-  margin-top: 10px;
+  margin-top: 4px;
   padding: 0 12px 8px;
   text-align: center;
 }
 
 .identity {
+  position: relative;
   grid-column: 1;
   grid-row: 2;
   margin-top: 4px;
@@ -386,6 +384,7 @@ h1 {
 }
 
 .about {
+  display: none;
   margin: 10px 0 0;
   font-family: "Raleway", sans-serif;
   font-size: 11px;
@@ -452,8 +451,19 @@ h1 {
   }
 
   .card {
+    position: static;
     grid-template-columns: 1fr;
     row-gap: 0;
+  }
+
+  .seal {
+    position: absolute;
+    left: 50%;
+    top: auto;
+    bottom: 24px;
+    width: 132px;
+    margin: 0;
+    transform: translateX(-50%);
   }
 
   .photo,
@@ -490,6 +500,7 @@ h1 {
   }
 
   .identity {
+    position: static;
     margin-top: 18px;
     padding: 0 22px;
   }
