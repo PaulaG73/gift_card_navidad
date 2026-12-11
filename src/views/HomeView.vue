@@ -33,17 +33,33 @@
           </span>
         </p>
 
-        <a
-          class="wa"
-          href="https://wa.me/56996450950?text=Hola%2C%20me%20regalaron%20una%20Gift%20Card%20de%20Mujer%20Andina%20Wines%20y%20quisiera%20coordinar%20la%20visita."
-          target="_blank"
-          rel="noopener"
-        >
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M12.04 2C6.58 2 2.15 6.4 2.15 11.83c0 1.74.46 3.44 1.34 4.94L2 22l5.39-1.4a10.1 10.1 0 0 0 4.65 1.12h.01c5.46 0 9.89-4.4 9.89-9.83C21.94 6.4 17.5 2 12.04 2zm5.76 14.12c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.12.11-1.81-.11-.41-.14-.95-.31-1.64-.61-2.89-1.25-4.77-4.16-4.91-4.35-.14-.19-1.16-1.54-1.16-2.94s.73-2.08 1-2.37c.26-.28.57-.35.76-.35h.55c.17 0 .41-.07.64.49.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.28.48-.14.17-.3.37-.42.5-.14.14-.28.29-.12.56.16.28.72 1.18 1.54 1.91 1.06.94 1.95 1.23 2.23 1.37.28.14.44.12.6-.07.17-.19.7-.81.88-1.09.19-.28.37-.23.62-.14.26.09 1.62.76 1.9.9.28.14.46.21.53.33.07.12.07.68-.17 1.36z"/>
-          </svg>
-          Comunícate aquí para coordinar tu visita durante el mes de enero
-        </a>
+        <div class="wa-block">
+          <p class="wa-note">Comunícate aquí para coordinar tu visita durante el mes de enero</p>
+          <div class="wa-links">
+            <a
+              class="wa"
+              href="https://wa.me/56996450950?text=Hola%2C%20me%20regalaron%20una%20Gift%20Card%20de%20Mujer%20Andina%20Wines%20y%20quisiera%20coordinar%20la%20visita."
+              target="_blank"
+              rel="noopener"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.15 6.4 2.15 11.83c0 1.74.46 3.44 1.34 4.94L2 22l5.39-1.4a10.1 10.1 0 0 0 4.65 1.12h.01c5.46 0 9.89-4.4 9.89-9.83C21.94 6.4 17.5 2 12.04 2zm5.76 14.12c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.12.11-1.81-.11-.41-.14-.95-.31-1.64-.61-2.89-1.25-4.77-4.16-4.91-4.35-.14-.19-1.16-1.54-1.16-2.94s.73-2.08 1-2.37c.26-.28.57-.35.76-.35h.55c.17 0 .41-.07.64.49.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.28.48-.14.17-.3.37-.42.5-.14.14-.28.29-.12.56.16.28.72 1.18 1.54 1.91 1.06.94 1.95 1.23 2.23 1.37.28.14.44.12.6-.07.17-.19.7-.81.88-1.09.19-.28.37-.23.62-.14.26.09 1.62.76 1.9.9.28.14.46.21.53.33.07.12.07.68-.17 1.36z"/>
+              </svg>
+              +56 9 9645 0950
+            </a>
+            <a
+              class="wa"
+              href="https://wa.me/56998241579?text=Hola%2C%20me%20regalaron%20una%20Gift%20Card%20de%20Mujer%20Andina%20Wines%20y%20quisiera%20coordinar%20la%20visita."
+              target="_blank"
+              rel="noopener"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.15 6.4 2.15 11.83c0 1.74.46 3.44 1.34 4.94L2 22l5.39-1.4a10.1 10.1 0 0 0 4.65 1.12h.01c5.46 0 9.89-4.4 9.89-9.83C21.94 6.4 17.5 2 12.04 2zm5.76 14.12c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.12.11-1.81-.11-.41-.14-.95-.31-1.64-.61-2.89-1.25-4.77-4.16-4.91-4.35-.14-.19-1.16-1.54-1.16-2.94s.73-2.08 1-2.37c.26-.28.57-.35.76-.35h.55c.17 0 .41-.07.64.49.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.28.48-.14.17-.3.37-.42.5-.14.14-.28.29-.12.56.16.28.72 1.18 1.54 1.91 1.06.94 1.95 1.23 2.23 1.37.28.14.44.12.6-.07.17-.19.7-.81.88-1.09.19-.28.37-.23.62-.14.26.09 1.62.76 1.9.9.28.14.46.21.53.33.07.12.07.68-.17 1.36z"/>
+              </svg>
+              +56 9 9824 1579
+            </a>
+          </div>
+        </div>
       </footer>
       </div>
 
@@ -598,17 +614,44 @@ h1 {
   border-bottom: 1px solid rgba(228, 201, 138, 0.45);
 }
 
+.wa-block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 10px 0 0;
+}
+
+.wa-note {
+  margin: 0;
+  max-width: 28ch;
+  font-family: "Raleway", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.4;
+  color: rgba(244, 247, 241, 0.86);
+}
+
+.wa-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
 .wa {
   display: flex;
   align-items: center;
   justify-content: flex-start;
   gap: 10px;
-  margin: 10px 0 0;
+  margin: 0;
   max-width: none;
   font-family: "Raleway", sans-serif;
   font-size: 14px;
   font-weight: 400;
-  font-style: italic;
+  font-style: normal;
+  letter-spacing: 0.02em;
   line-height: 1.4;
   color: rgba(244, 247, 241, 0.86);
   text-decoration: none;
@@ -688,8 +731,15 @@ h1 {
 
   .place-line,
   .routes,
-  .wa {
+  .wa,
+  .wa-block,
+  .wa-links {
+    align-items: center;
     justify-content: center;
+  }
+
+  .wa-note {
+    max-width: 34ch;
   }
 
   .dedicate,
@@ -786,7 +836,10 @@ h1 {
   }
 
   .greeting {
-    font-size: 36px;
+    font-size: 48px;
+    color: #a83248;
+    -webkit-text-stroke: 0.4px #8e2a3c;
+    text-shadow: 0 1px 1px rgba(40, 8, 12, 0.45);
   }
 }
 </style>
